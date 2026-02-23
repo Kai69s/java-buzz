@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu | Java Buzz</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">☕ Java Buzz</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="location.html">Location</a></li>
+<li><a href="order.html">Cart</a></li>
+</ul>
+</nav>
+
+<section class="section menu-section">
+<div class="menu-header">
+<h2>☕ Our Signature Collection</h2>
+<p class="menu-subtitle">Handpicked beans, masterfully crafted beverages</p>
+</div>
+
+<!-- COFFEE SECTION -->
+<div class="menu-category">
+<h3 class="category-title">Premium Coffee Drinks</h3>
+<div class="grid">
+
+<div class="card">
+<div class="card-badge">Best Seller</div>
+<img src="https://mississippimudcoffee.com/cdn/shop/articles/espresso-e1729187531511_3b0fd15f-18aa-4d1a-9044-10d798af789d.jpg?v=1744410318" alt="Espresso" onclick="openImageModal('https://mississippimudcoffee.com/cdn/shop/articles/espresso-e1729187531511_3b0fd15f-18aa-4d1a-9044-10d798af789d.jpg?v=1744410318', 'Espresso')">
+<div class="card-content">
+<h3>Espresso</h3>
+<p class="description">Bold, concentrated shot of pure coffee perfection</p>
+<p class="price">$3</p>
+<button onclick="addToCart('Espresso',3,'https://mississippimudcoffee.com/cdn/shop/articles/espresso-e1729187531511_3b0fd15f-18aa-4d1a-9044-10d798af789d.jpg?v=1744410318')">Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<div class="card-badge">Popular</div>
+<img src="https://weaverscoffee.com/cdn/shop/articles/Latte_Art_coffee_with_a_woman_s_right_hand_touching_the_saucer_1000x.jpg?v=1694984395" alt="Latte" onclick="openImageModal('https://weaverscoffee.com/cdn/shop/articles/Latte_Art_coffee_with_a_woman_s_right_hand_touching_the_saucer_1000x.jpg?v=1694984395', 'Latte')">
+<div class="card-content">
+<h3>Latte</h3>
+<p class="description">Silky smooth espresso with velvety steamed milk</p>
+<p class="price">$5</p>
+<button onclick="addToCart('Latte',5,'https://weaverscoffee.com/cdn/shop/articles/Latte_Art_coffee_with_a_woman_s_right_hand_touching_the_saucer_1000x.jpg?v=1694984395')">Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://t4.ftcdn.net/jpg/01/55/79/11/360_F_155791133_z8cGolAA1R2YrOYt8Uo5r9KxGifREs74.jpg" alt="Cappuccino" onclick="openImageModal('https://t4.ftcdn.net/jpg/01/55/79/11/360_F_155791133_z8cGolAA1R2YrOYt8Uo5r9KxGifREs74.jpg', 'Cappuccino')">
+<div class="card-content">
+<h3>Cappuccino</h3>
+<p class="description">Perfect balance of espresso, steamed milk & foam</p>
+<p class="price">$4</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-badge">Must Try</div>
+<img src="https://media.istockphoto.com/id/157675911/photo/cappuccino-topped-with-swirls-of-chocolate-sauce.jpg?s=612x612&w=0&k=20&c=606NMYMjVnTmpSnJI537_IjW3lqfNJaH7Lc9Qg0BXPU=" alt="Mocha" onclick="openImageModal('https://media.istockphoto.com/id/157675911/photo/cappuccino-topped-with-swirls-of-chocolate-sauce.jpg?s=612x612&w=0&k=20&c=606NMYMjVnTmpSnJI537_IjW3lqfNJaH7Lc9Qg0BXPU=', 'Mocha')">
+<div class="card-content">
+<h3>Mocha</h3>
+<p class="description">Rich espresso blended with creamy chocolate & milk</p>
+<p class="price">$6</p>
+<button onclick="addToCart('Mocha',6)">Add to Cart</button>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- DESSERTS SECTION -->
+<div class="menu-category">
+<h3 class="category-title">🍰 Artisan Desserts</h3>
+<div class="grid">
+
+<div class="card">
+<div class="card-badge">Signature</div>
+<img src="https://sugarspunrun.com/wp-content/uploads/2019/01/Best-Cheesecake-Recipe-2-1-of-1-4.jpg" alt="Cheesecake" onclick="openImageModal('https://sugarspunrun.com/wp-content/uploads/2019/01/Best-Cheesecake-Recipe-2-1-of-1-4.jpg', 'Cheesecake')">
+<div class="card-content">
+<h3>Cheesecake</h3>
+<p class="description">Creamy, luxurious New York style cheesecake</p>
+<p class="price">$7</p>
+<button onclick="addToCart('Cheesecake',7)">Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://icecreambakery.in/wp-content/uploads/2024/12/Brownie-Recipe-with-Cocoa-Powder-1200x900.jpg" alt="Chocolate Brownie" onclick="openImageModal('https://icecreambakery.in/wp-content/uploads/2024/12/Brownie-Recipe-with-Cocoa-Powder-1200x900.jpg', 'Chocolate Brownie')">
+<div class="card-content">
+<h3>Chocolate Brownie</h3>
+<p class="description">Decadent fudgy brownie with premium cocoa</p>
+<p class="price">$5</p>
+<button onclick="addToCart('Brownie',5)">Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://media.istockphoto.com/id/1001971972/photo/breakfast-with-croissants-coffee-orange-juice-and-berries.jpg?s=612x612&w=0&k=20&c=wTVT_klrQJrY3_fMa23nl18vEa8KGUXokHSzB39t9hg=" alt="Butter Croissant" onclick="openImageModal('https://media.istockphoto.com/id/1001971972/photo/breakfast-with-croissants-coffee-orange-juice-and-berries.jpg?s=612x612&w=0&k=20&c=wTVT_klrQJrY3_fMa23nl18vEa8KGUXokHSzB39t9hg=', 'Butter Croissant')">
+<div class="card-content">
+<h3>Butter Croissant</h3>
+<p class="description">Golden, flaky layers of buttery French pastry</p>
+<p class="price">$4</p>
+<button onclick="addToCart('Croissant',4)">Add to Cart</button>
+</div>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Java Buzz</p>
+</footer>
+
+<!-- IMAGE MODAL -->
+<div id="imageModal" class="modal">
+  <span class="modal-close" onclick="closeImageModal()">&times;</span>
+  <img id="modalImage" src="" alt="">
+  <div id="modalCaption"></div>
+</div>
+
+<script src="js/cart.js"></script>
+<script>
+function openImageModal(imageSrc, imageName) {
+  let modal = document.getElementById("imageModal");
+  let modalImg = document.getElementById("modalImage");
+  let captionText = document.getElementById("modalCaption");
+  
+  modal.style.display = "flex";
+  modalImg.src = imageSrc;
+  captionText.textContent = imageName;
+  document.body.style.overflow = "hidden";
+}
+
+function closeImageModal() {
+  let modal = document.getElementById("imageModal");
+  modal.style.display = "none";
+  document.body.style.overflow = "auto";
+}
+
+// Close modal when clicking outside the image
+window.onclick = function(event) {
+  let modal = document.getElementById("imageModal");
+  if (event.target == modal) {
+    closeImageModal();
+  }
+}
+</script>
+</body>
+</html>

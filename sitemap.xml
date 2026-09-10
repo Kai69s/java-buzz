@@ -1,24 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-<url>
-<loc>https://Kai69s.github.io/java-buzz/index.html</loc>
-</url>
-
-<url>
-<loc>https://Kai69s.github.io/java-buzz/menu.html</loc>
-</url>
-
-<url>
-<loc>https://Kai69s.github.io/java-buzz/blog.html</loc>
-</url>
-
-<url>
-<loc>https://.github.io/java-buzz/location.html</loc>
-</url>
-
-<url>
-<loc>https://Kai69s.github.io/java-buzz/order.html</loc>
-</url>
-
+  <url>
+    <loc>https://mustafaahmed-sec.github.io/java-buzz/</loc>
+  </url>
+  <url>
+    <loc>https://mustafaahmed-sec.github.io/java-buzz/menu.html</loc>
+  </url>
+  <url>
+    <loc>https://mustafaahmed-sec.github.io/java-buzz/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://mustafaahmed-sec.github.io/java-buzz/location.html</loc>
+  </url>
+  <url>
+    <loc>https://mustafaahmed-sec.github.io/java-buzz/order.html</loc>
+  </url>
 </urlset>
